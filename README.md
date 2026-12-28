@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a0533,100:6d28d9&height=180&section=header&text=Persian-Teen&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Networking%20%7C%20Cybersecurity%20%7C%20Anime&descAlignY=58&descSize=17" width="100%" />
+<img src="assets/banner.svg" width="100%" alt="Persian-Teen — Networking, Cybersecurity, Anime" />
 
 <a href="https://github.com/Persian-Teen">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=A78BFA&center=true&vCenter=true&width=620&lines=Learning+Networking+%26+CompTIA+Network%2B;Next+Mission%3A+Cybersecurity;Think+like+a+strategist.+Learn+like+a+hacker." alt="Typing SVG" />
@@ -73,8 +73,9 @@ When I'm not studying packets and protocols, I'm into **anime** and **TV series*
 
 - ♟️ **Code Geass** — *"The only ones who should kill are those who are prepared to be killed."*
 - 💻 **Mr. Robot** — *"Hello, friend."*
+- 🎭 **Money Heist** — *"The plan is perfect. Now execute it."*
 
-Strategy from Zero. Curiosity from Elliot. Discipline from the lab.
+Strategy from Zero. Curiosity from Elliot. Precision from the Professor. Discipline from the lab.
 
 ---
 
