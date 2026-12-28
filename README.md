@@ -8,21 +8,9 @@
 
 ---
 
-## 🖥️ `persian-teen@github:~$`
-
-```bash
-$ whoami
-Persian-Teen
-
-$ cat current_mission.txt
-Master networking fundamentals and earn CompTIA Network+
-
-$ cat next_mission.txt
-Cybersecurity — understand systems deeply, then learn how to defend them
-
-$ ./philosophy.sh
-"Strategy first. Knowledge always. Shortcuts never."
-```
+<div align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Linux terminal — whoami: Persian-Teen" />
+</div>
 
 > [!TIP]
 > ♟️ **First, understand the network. Then, protect it.** 🔐
@@ -47,6 +35,19 @@ Right now I'm building my foundation in **computer networking** 🌐 and studyin
 - [ ] 🟣 **Stage 02** — CompTIA Network+
 - [ ] 🟡 **Stage 03** — Home lab
 - [ ] 🔴 **Stage 04** — Cybersecurity
+
+```mermaid
+flowchart LR
+    A["🟢 Decide to be<br/>different"] --> B["🟣 Networking<br/>fundamentals"]
+    B --> C["🟣 CompTIA<br/>Network+"]
+    C --> D["🟡 Home<br/>Lab"]
+    D --> E["🔴 Cyber-<br/>security"]
+    style A fill:#0a1f14,stroke:#22c55e,color:#e6edf3
+    style B fill:#1b1030,stroke:#a78bfa,color:#e6edf3
+    style C fill:#1b1030,stroke:#a78bfa,color:#e6edf3
+    style D fill:#241a08,stroke:#fbbf24,color:#e6edf3
+    style E fill:#240d12,stroke:#f87171,color:#e6edf3
+```
 
 | Stage | Focus | Progress | Status |
 |:---:|---|:---:|:---:|
