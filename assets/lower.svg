@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1400" viewBox="0 0 1000 1400" role="img" aria-label="About Persian-Teen, roadmap, toolbox, repositories and interests: Code Geass, Mr. Robot, Money Heist">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f0d"/><stop offset=".55" stop-color="#0d1117"/><stop offset="1" stop-color="#140a24"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22c55e"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+<linearGradient id="barP" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+<linearGradient id="barG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#4ade80"/></linearGradient>
+<style>
+text{font-family:"Fira Code","JetBrains Mono",Consolas,"Courier New",monospace}
+.h{font-size:28px;font-weight:700;fill:#f0f6fc}
+.body{font-size:19px;fill:#c9d1d9}
+.small{font-size:16px;fill:#8b949e}
+.green{fill:#4ade80} .purple{fill:#c4b5fd} .red{fill:#f87171} .yellow{fill:#fbbf24} .blue{fill:#7dd3fc} .pink{fill:#f0abfc}
+.bold{font-weight:700}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 2.2s ease-out both}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.float{animation:float 4s ease-in-out infinite}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+</style></defs>
+<rect x="2" y="2" width="996" height="184" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g opacity=".35" stroke="#7c3aed"><line x1="880" y1="26" x2="930" y2="56"/><line x1="930" y1="56" x2="965" y2="24"/></g><circle cx="880" cy="26" r="4" fill="#4ade80" class="pulse"/><circle cx="930" cy="56" r="4" fill="#c4b5fd" class="pulse"/><circle cx="965" cy="24" r="4" fill="#f87171" class="pulse"/>
+<text x="34" y="52" class="h"><tspan class="purple">♟</tspan>  About Me</text><line x1="34" y1="68" x2="966" y2="68" stroke="#30363d"/>
+<text x="34" y="104" class="body">I'm a <tspan class="purple bold">Persian teenager</tspan> who decided to be different. <tspan class="pink">◉</tspan></text>
+<text x="34" y="136" class="body">Building my foundation in <tspan class="green bold">computer networking</tspan> and studying for</text>
+<text x="34" y="164" class="body"><tspan class="yellow bold">CompTIA Network+</tspan> — because you can't secure what you don't understand.</text>
+<rect x="2" y="202" width="996" height="372" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g opacity=".35" stroke="#7c3aed"><line x1="880" y1="226" x2="930" y2="256"/><line x1="930" y1="256" x2="965" y2="224"/></g><circle cx="880" cy="226" r="4" fill="#4ade80" class="pulse"/><circle cx="930" cy="256" r="4" fill="#c4b5fd" class="pulse"/><circle cx="965" cy="224" r="4" fill="#f87171" class="pulse"/>
+<text x="34" y="252" class="h"><tspan class="green">🗺</tspan>  The Roadmap</text><line x1="34" y1="268" x2="966" y2="268" stroke="#30363d"/>
+<rect x="34" y="264" width="932" height="66" rx="10" fill="#11161d" stroke="#30363d"/>
+<text x="52" y="294" class="body"><tspan class="purple bold">[01]</tspan>  <tspan class="bold" fill="#f0f6fc">Networking fundamentals</tspan></text>
+<text x="52" y="318" class="small">OSI · TCP/IP · IPv4/IPv6 · Subnetting</text>
+<text x="948" y="294" text-anchor="end" class="small purple bold">IN PROGRESS</text>
+<rect x="700" y="306" width="248" height="8" rx="4" fill="#21262d"/><rect class="bar" x="700" y="306" width="153" height="8" rx="4" fill="url(#barP)"/>
+<rect x="34" y="340" width="932" height="66" rx="10" fill="#11161d" stroke="#30363d"/>
+<text x="52" y="370" class="body"><tspan class="purple bold">[02]</tspan>  <tspan class="bold" fill="#f0f6fc">CompTIA Network+</tspan></text>
+<text x="52" y="394" class="small">Routing · Switching · VLANs · DHCP · DNS · NAT</text>
+<text x="948" y="370" text-anchor="end" class="small purple bold">IN PROGRESS</text>
+<rect x="700" y="382" width="248" height="8" rx="4" fill="#21262d"/><rect class="bar" x="700" y="382" width="111" height="8" rx="4" fill="url(#barP)"/>
+<rect x="34" y="416" width="932" height="66" rx="10" fill="#11161d" stroke="#30363d"/>
+<text x="52" y="446" class="body"><tspan class="yellow bold">[03]</tspan>  <tspan class="bold" fill="#f0f6fc">Home Lab</tspan></text>
+<text x="52" y="470" class="small">Virtual networks · Firewalls · Traffic analysis</text>
+<text x="948" y="446" text-anchor="end" class="small yellow bold">NEXT</text>
+<rect x="700" y="458" width="248" height="8" rx="4" fill="#21262d"/><rect class="bar" x="700" y="458" width="37" height="8" rx="4" fill="url(#barG)"/>
+<rect x="34" y="492" width="932" height="66" rx="10" fill="#11161d" stroke="#30363d"/>
+<text x="52" y="522" class="body"><tspan class="red bold">[04]</tspan>  <tspan class="bold" fill="#f0f6fc">Cybersecurity</tspan></text>
+<text x="52" y="546" class="small">Security fundamentals · Wireshark · TryHackMe</text>
+<text x="948" y="522" text-anchor="end" class="small red bold">GOAL</text>
+<rect x="700" y="534" width="248" height="8" rx="4" fill="#21262d"/><rect class="bar" x="700" y="534" width="12" height="8" rx="4" fill="url(#barG)"/>
+<rect x="2" y="590" width="996" height="176" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g opacity=".35" stroke="#7c3aed"><line x1="880" y1="614" x2="930" y2="644"/><line x1="930" y1="644" x2="965" y2="612"/></g><circle cx="880" cy="614" r="4" fill="#4ade80" class="pulse"/><circle cx="930" cy="644" r="4" fill="#c4b5fd" class="pulse"/><circle cx="965" cy="612" r="4" fill="#f87171" class="pulse"/>
+<text x="34" y="640" class="h"><tspan class="yellow">🧰</tspan>  Toolbox</text><line x1="34" y1="656" x2="966" y2="656" stroke="#30363d"/>
+<rect x="34" y="676" width="300" height="36" rx="18" fill="#11161d" stroke="#38bdf8" stroke-opacity=".55"/><circle cx="58" cy="694" r="5" fill="#38bdf8"/><text x="76" y="700" class="body bold">Cisco Packet Tracer</text>
+<rect x="350" y="676" width="300" height="36" rx="18" fill="#11161d" stroke="#38bdf8" stroke-opacity=".55"/><circle cx="374" cy="694" r="5" fill="#38bdf8"/><text x="392" y="700" class="body bold">Wireshark</text>
+<rect x="666" y="676" width="300" height="36" rx="18" fill="#11161d" stroke="#facc15" stroke-opacity=".55"/><circle cx="690" cy="694" r="5" fill="#facc15"/><text x="708" y="700" class="body bold">Linux</text>
+<rect x="34" y="720" width="300" height="36" rx="18" fill="#11161d" stroke="#facc15" stroke-opacity=".55"/><circle cx="58" cy="738" r="5" fill="#facc15"/><text x="76" y="744" class="body bold">Python</text>
+<rect x="350" y="720" width="300" height="36" rx="18" fill="#11161d" stroke="#f87171" stroke-opacity=".55"/><circle cx="374" cy="738" r="5" fill="#f87171"/><text x="392" y="744" class="body bold">Git</text>
+<rect x="666" y="720" width="300" height="36" rx="18" fill="#11161d" stroke="#e6edf3" stroke-opacity=".55"/><circle cx="690" cy="738" r="5" fill="#e6edf3"/><text x="708" y="744" class="body bold">GitHub</text>
+<rect x="2" y="782" width="996" height="252" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g opacity=".35" stroke="#7c3aed"><line x1="880" y1="806" x2="930" y2="836"/><line x1="930" y1="836" x2="965" y2="804"/></g><circle cx="880" cy="806" r="4" fill="#4ade80" class="pulse"/><circle cx="930" cy="836" r="4" fill="#c4b5fd" class="pulse"/><circle cx="965" cy="804" r="4" fill="#f87171" class="pulse"/>
+<text x="34" y="832" class="h"><tspan class="blue">📂</tspan>  What You'll Find Here</text><line x1="34" y1="848" x2="966" y2="848" stroke="#30363d"/>
+<text x="52" y="880" class="body"><tspan class="purple">▸</tspan>  <tspan class="purple bold">network-plus-labs</tspan>  <tspan class="small">— hands-on Network+ labs with topologies &amp; notes</tspan></text>
+<text x="52" y="922" class="body"><tspan class="green">▸</tspan>  <tspan class="green bold">home-lab</tspan>  <tspan class="small">— my home network lab, documented step by step</tspan></text>
+<text x="52" y="964" class="body"><tspan class="yellow">▸</tspan>  <tspan class="yellow bold">network-scripts</tspan>  <tspan class="small">— small Python / Bash tools for networking tasks</tspan></text>
+<text x="52" y="1006" class="body"><tspan class="red">▸</tspan>  <tspan class="red bold">security-writeups</tspan>  <tspan class="small">— notes from my cybersecurity learning journey</tspan></text>
+<rect x="2" y="1050" width="996" height="252" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g opacity=".35" stroke="#7c3aed"><line x1="880" y1="1074" x2="930" y2="1104"/><line x1="930" y1="1104" x2="965" y2="1072"/></g><circle cx="880" cy="1074" r="4" fill="#4ade80" class="pulse"/><circle cx="930" cy="1104" r="4" fill="#c4b5fd" class="pulse"/><circle cx="965" cy="1072" r="4" fill="#f87171" class="pulse"/>
+<text x="34" y="1100" class="h"><tspan class="pink">🎭</tspan>  Beyond the Terminal</text><line x1="34" y1="1116" x2="966" y2="1116" stroke="#30363d"/>
+<text x="34" y="1144" class="body">Anime &amp; series about <tspan class="purple bold">strategy</tspan>, <tspan class="red bold">rebellion</tspan> and <tspan class="green bold">hacking</tspan>:</text>
+<g class="float" style="animation-delay:0.0s"><rect x="34" y="1168" width="300" height="112" rx="12" fill="#11161d" stroke="#7c3aed" stroke-opacity=".7"/>
+<text x="54" y="1200" class="body"><tspan class="purple">♟</tspan>  <tspan class="bold" fill="#f0f6fc">Code Geass</tspan></text>
+<text x="54" y="1228" class="small">"The only ones who</text>
+<text x="54" y="1248" class="small">should kill are those</text>
+<text x="54" y="1268" class="small">who are prepared</text>
+<text x="54" y="1288" class="small">to be killed."</text>
+</g>
+<g class="float" style="animation-delay:0.7s"><rect x="350" y="1168" width="300" height="112" rx="12" fill="#11161d" stroke="#22c55e" stroke-opacity=".7"/>
+<text x="370" y="1200" class="body"><tspan class="green">💻</tspan>  <tspan class="bold" fill="#f0f6fc">Mr. Robot</tspan></text>
+<text x="370" y="1228" class="small">"Hello, friend."</text>
+<text x="370" y="1268" class="small">fsociety_</text>
+</g>
+<g class="float" style="animation-delay:1.4s"><rect x="666" y="1168" width="300" height="112" rx="12" fill="#11161d" stroke="#dc2626" stroke-opacity=".7"/>
+<text x="686" y="1200" class="body"><tspan class="red">🎭</tspan>  <tspan class="bold" fill="#f0f6fc">Money Heist</tspan></text>
+<text x="686" y="1228" class="small">"The plan is perfect.</text>
+<text x="686" y="1248" class="small">Now execute it."</text>
+<text x="686" y="1288" class="small">Bella ciao.</text>
+</g>
+<rect x="2" y="1318" width="996" height="80" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<g opacity=".35" stroke="#7c3aed"><line x1="880" y1="1342" x2="930" y2="1372"/><line x1="930" y1="1372" x2="965" y2="1340"/></g><circle cx="880" cy="1342" r="4" fill="#4ade80" class="pulse"/><circle cx="930" cy="1372" r="4" fill="#c4b5fd" class="pulse"/><circle cx="965" cy="1340" r="4" fill="#f87171" class="pulse"/>
+<text x="500" y="1368" text-anchor="middle" class="body bold">🌐 First, understand the network. <tspan class="green">Then, protect it.</tspan> 🔐</text>
+</svg>
