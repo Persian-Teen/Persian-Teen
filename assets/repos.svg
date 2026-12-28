@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="284" viewBox="0 0 1000 284" role="img" aria-label="repos">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1030"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset=".6" stop-color="#e879f9"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+<clipPath id="clip"><rect x="2" y="2" width="996" height="280" rx="20"/></clipPath>
+<style>
+text{font-family:"Segoe UI",Arial,Helvetica,sans-serif}
+.h{font-size:30px;font-weight:800;fill:#f0f6fc}
+.body{font-size:19px;fill:#c9d1d9} .small{font-size:16px;fill:#9aa7b4}
+.bold{font-weight:700} .purple{fill:#c4b5fd} .green{fill:#4ade80} .red{fill:#f87171} .yellow{fill:#fbbf24} .pink{fill:#f0abfc}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 2s ease-out both}
+.float{animation:float 4s ease-in-out infinite}
+.fall{animation:fall linear infinite} .sway{animation:sway ease-in-out infinite alternate}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes fall{from{transform:translateY(-36px)}to{transform:translateY(320px)}}
+@keyframes sway{from{transform:translateX(-16px) rotate(-28deg)}to{transform:translateX(16px) rotate(32deg)}}
+</style></defs>
+<rect x="2" y="2" width="996" height="280" rx="20" fill="url(#g)" stroke="#a78bfa" stroke-opacity=".55" stroke-width="2"/>
+<g clip-path="url(#clip)">
+<text x="940" y="266" text-anchor="end" font-size="110" fill="#a78bfa" opacity=".10">📂</text>
+<path d="M2 34 L150 2 L330 2 L190 34 Z" fill="#a78bfa" opacity=".18"/>
+<g transform="translate(410 38) rotate(166) scale(0.95)" opacity="0.42"><path d="M86 34 Q210 8 372 14 L378 20 Q226 40 96 48 Z" fill="#dbeafe"/>
+<path d="M86 34 Q210 8 372 14" fill="none" stroke="#f0abfc" stroke-width="2.5"/>
+<ellipse cx="82" cy="40" rx="7" ry="17" fill="#7c3aed" transform="rotate(18 82 40)"/>
+<rect x="8" y="34" width="72" height="13" rx="6" fill="#1f2937" stroke="#c4b5fd" stroke-width="2" transform="rotate(7 44 40)"/>
+<path d="M18 36 L30 48 M34 35 L46 47 M50 34 L62 46" stroke="#c4b5fd" stroke-width="2"/></g>
+<text x="38" y="58" class="h">📂  What You'll Find Here</text>
+<rect x="38" y="80" width="456" height="86" rx="14" fill="#11161d" fill-opacity=".88" stroke="#30363d"/><rect x="38" y="80" width="6" height="86" rx="3" fill="#a78bfa"/>
+<text x="64" y="114" class="body"><tspan class="purple bold">network-plus-labs</tspan></text>
+<text x="64" y="142" class="small">Hands-on Network+ labs with topologies and notes</text>
+<rect x="510" y="80" width="456" height="86" rx="14" fill="#11161d" fill-opacity=".88" stroke="#30363d"/><rect x="510" y="80" width="6" height="86" rx="3" fill="#4ade80"/>
+<text x="536" y="114" class="body"><tspan class="green bold">home-lab</tspan></text>
+<text x="536" y="142" class="small">My home network lab, documented step by step</text>
+<rect x="38" y="178" width="456" height="86" rx="14" fill="#11161d" fill-opacity=".88" stroke="#30363d"/><rect x="38" y="178" width="6" height="86" rx="3" fill="#fbbf24"/>
+<text x="64" y="212" class="body"><tspan class="yellow bold">network-scripts</tspan></text>
+<text x="64" y="240" class="small">Small Python / Bash tools for networking tasks</text>
+<rect x="510" y="178" width="456" height="86" rx="14" fill="#11161d" fill-opacity=".88" stroke="#30363d"/><rect x="510" y="178" width="6" height="86" rx="3" fill="#f87171"/>
+<text x="536" y="212" class="body"><tspan class="red bold">security-writeups</tspan></text>
+<text x="536" y="240" class="small">Notes from my cybersecurity learning journey</text>
+<g class="fall" style="animation-duration:11s;animation-delay:-7s"><g class="sway" style="animation-duration:3.8s"><path transform="translate(777 0) scale(1.22)" opacity="0.69" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:12s;animation-delay:-13s"><g class="sway" style="animation-duration:3.4s"><path transform="translate(145 0) scale(1.79)" opacity="0.88" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:15s;animation-delay:-5s"><g class="sway" style="animation-duration:3.2s"><path transform="translate(541 0) scale(1.14)" opacity="0.7" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:15s;animation-delay:-8s"><g class="sway" style="animation-duration:3.6s"><path transform="translate(591 0) scale(1.29)" opacity="0.81" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:13s;animation-delay:-10s"><g class="sway" style="animation-duration:3.3s"><path transform="translate(741 0) scale(1.03)" opacity="0.62" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:11s;animation-delay:-13s"><g class="sway" style="animation-duration:3.5s"><path transform="translate(714 0) scale(1.39)" opacity="0.81" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:11s;animation-delay:-10s"><g class="sway" style="animation-duration:3.2s"><path transform="translate(330 0) scale(1.14)" opacity="0.84" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:11s;animation-delay:-5s"><g class="sway" style="animation-duration:3.7s"><path transform="translate(822 0) scale(1.54)" opacity="0.69" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:14s;animation-delay:-12s"><g class="sway" style="animation-duration:3.0s"><path transform="translate(692 0) scale(1.29)" opacity="0.61" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+</g></svg>
