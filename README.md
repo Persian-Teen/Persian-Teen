@@ -16,19 +16,9 @@
 
 ---
 
-```bash
-$ whoami
-Persian-Teen
-
-$ current_mission
-Master networking fundamentals and earn CompTIA Network+
-
-$ next_mission
-Cybersecurity — understand systems deeply, then learn how to defend them
-
-$ philosophy
-"Strategy first. Knowledge always. Shortcuts never."
-```
+<div align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Linux terminal — whoami: Persian-Teen" />
+</div>
 
 ## ♟️ About Me
 
