@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="428" viewBox="0 0 1000 428" role="img" aria-label="roadmap">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1f14"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset=".6" stop-color="#e879f9"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+<clipPath id="clip"><rect x="2" y="2" width="996" height="424" rx="20"/></clipPath>
+<style>
+text{font-family:"Segoe UI",Arial,Helvetica,sans-serif}
+.h{font-size:30px;font-weight:800;fill:#f0f6fc}
+.body{font-size:19px;fill:#c9d1d9} .small{font-size:16px;fill:#9aa7b4}
+.bold{font-weight:700} .purple{fill:#c4b5fd} .green{fill:#4ade80} .red{fill:#f87171} .yellow{fill:#fbbf24} .pink{fill:#f0abfc}
+.bar{transform-box:fill-box;transform-origin:left center;animation:grow 2s ease-out both}
+.float{animation:float 4s ease-in-out infinite}
+.fall{animation:fall linear infinite} .sway{animation:sway ease-in-out infinite alternate}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes fall{from{transform:translateY(-36px)}to{transform:translateY(464px)}}
+@keyframes sway{from{transform:translateX(-16px) rotate(-28deg)}to{transform:translateX(16px) rotate(32deg)}}
+</style></defs>
+<rect x="2" y="2" width="996" height="424" rx="20" fill="url(#g)" stroke="#22c55e" stroke-opacity=".55" stroke-width="2"/>
+<g clip-path="url(#clip)">
+<text x="940" y="410" text-anchor="end" font-size="110" fill="#22c55e" opacity=".10">🗺</text>
+<path d="M2 34 L150 2 L330 2 L190 34 Z" fill="#22c55e" opacity=".18"/>
+<g transform="translate(410 38) rotate(166) scale(0.95)" opacity="0.42"><path d="M86 34 Q210 8 372 14 L378 20 Q226 40 96 48 Z" fill="#dbeafe"/>
+<path d="M86 34 Q210 8 372 14" fill="none" stroke="#f0abfc" stroke-width="2.5"/>
+<ellipse cx="82" cy="40" rx="7" ry="17" fill="#7c3aed" transform="rotate(18 82 40)"/>
+<rect x="8" y="34" width="72" height="13" rx="6" fill="#1f2937" stroke="#c4b5fd" stroke-width="2" transform="rotate(7 44 40)"/>
+<path d="M18 36 L30 48 M34 35 L46 47 M50 34 L62 46" stroke="#c4b5fd" stroke-width="2"/></g>
+<text x="38" y="58" class="h">🗺️  The Roadmap</text>
+<line x1="64" y1="86" x2="64" y2="362" stroke="#30363d" stroke-width="3"/>
+<circle cx="64" cy="102" r="13" fill="#0d1117" stroke="#a78bfa" stroke-width="3"/>
+<text x="96" y="96" class="body"><tspan class="purple bold">01</tspan>   <tspan class="bold" fill="#f0f6fc">Networking fundamentals</tspan></text>
+<text x="950" y="96" text-anchor="end" class="small purple bold">IN PROGRESS</text>
+<text x="96" y="122" class="small">OSI · TCP/IP · IPv4/IPv6 · Subnetting</text>
+<rect x="96" y="134" width="854" height="9" rx="4.5" fill="#21262d"/><rect class="bar" x="96" y="134" width="529" height="9" rx="4.5" fill="url(#bar)"/>
+<circle cx="64" cy="186" r="13" fill="#0d1117" stroke="#a78bfa" stroke-width="3"/>
+<text x="96" y="180" class="body"><tspan class="purple bold">02</tspan>   <tspan class="bold" fill="#f0f6fc">CompTIA Network+</tspan></text>
+<text x="950" y="180" text-anchor="end" class="small purple bold">IN PROGRESS</text>
+<text x="96" y="206" class="small">Routing · Switching · VLANs · DHCP · DNS · NAT</text>
+<rect x="96" y="218" width="854" height="9" rx="4.5" fill="#21262d"/><rect class="bar" x="96" y="218" width="384" height="9" rx="4.5" fill="url(#bar)"/>
+<circle cx="64" cy="270" r="13" fill="#0d1117" stroke="#fbbf24" stroke-width="3"/>
+<text x="96" y="264" class="body"><tspan class="yellow bold">03</tspan>   <tspan class="bold" fill="#f0f6fc">Home Lab</tspan></text>
+<text x="950" y="264" text-anchor="end" class="small yellow bold">NEXT</text>
+<text x="96" y="290" class="small">Virtual networks · Firewalls · Traffic analysis</text>
+<rect x="96" y="302" width="854" height="9" rx="4.5" fill="#21262d"/><rect class="bar" x="96" y="302" width="128" height="9" rx="4.5" fill="url(#bar)"/>
+<circle cx="64" cy="354" r="13" fill="#0d1117" stroke="#f87171" stroke-width="3"/>
+<text x="96" y="348" class="body"><tspan class="red bold">04</tspan>   <tspan class="bold" fill="#f0f6fc">Cybersecurity</tspan></text>
+<text x="950" y="348" text-anchor="end" class="small red bold">GOAL</text>
+<text x="96" y="374" class="small">Security fundamentals · Wireshark · TryHackMe</text>
+<rect x="96" y="386" width="854" height="9" rx="4.5" fill="#21262d"/><rect class="bar" x="96" y="386" width="51" height="9" rx="4.5" fill="url(#bar)"/>
+<g class="fall" style="animation-duration:11s;animation-delay:-1s"><g class="sway" style="animation-duration:3.3s"><path transform="translate(179 0) scale(1.27)" opacity="0.83" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:14s;animation-delay:-11s"><g class="sway" style="animation-duration:3.7s"><path transform="translate(640 0) scale(1.27)" opacity="0.62" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:14s;animation-delay:-5s"><g class="sway" style="animation-duration:2.7s"><path transform="translate(522 0) scale(1.15)" opacity="0.69" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:9s;animation-delay:-11s"><g class="sway" style="animation-duration:3.3s"><path transform="translate(292 0) scale(1.29)" opacity="0.66" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:11s;animation-delay:-6s"><g class="sway" style="animation-duration:2.5s"><path transform="translate(458 0) scale(1.46)" opacity="0.5" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:13s;animation-delay:-3s"><g class="sway" style="animation-duration:3.7s"><path transform="translate(215 0) scale(1.1)" opacity="0.6" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:11s;animation-delay:-8s"><g class="sway" style="animation-duration:3.6s"><path transform="translate(503 0) scale(1.28)" opacity="0.71" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:13s;animation-delay:-11s"><g class="sway" style="animation-duration:2.9s"><path transform="translate(140 0) scale(1.62)" opacity="0.65" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+<g class="fall" style="animation-duration:9s;animation-delay:-3s"><g class="sway" style="animation-duration:3.9s"><path transform="translate(473 0) scale(1.27)" opacity="0.74" d="M0 -9 C7 -7 10 1 6 8 C3 12 -3 12 -6 8 C-10 1 -7 -7 0 -9 Z" fill="#f472b6" stroke="#fbcfe8"/></g></g>
+</g></svg>
