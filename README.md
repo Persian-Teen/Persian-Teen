@@ -12,59 +12,6 @@
   <img src="assets/terminal.svg" width="100%" alt="Linux terminal — whoami: Persian-Teen" />
 </div>
 
-## ♟️ About Me
-
-I'm a Persian teenager who decided to be different.
-
-Right now, I'm building my foundation in **computer networking** and studying for **CompTIA Network+**. My long-term goal is **cybersecurity** — and I believe you can't truly secure a network if you don't understand how it works.
-
-This GitHub is my public lab notebook: labs, notes, scripts, and everything I learn along the way.
-
-## 🗺️ The Roadmap
-
-| Stage | Focus | Status |
-|:---:|---|:---:|
-| `01` | Networking fundamentals — OSI, TCP/IP, IPv4/IPv6, subnetting | 🔄 In progress |
-| `02` | CompTIA Network+ — routing, switching, VLANs, DHCP, DNS, NAT | 🔄 In progress |
-| `03` | Home lab — virtual networks, firewalls, traffic analysis | ⏳ Next |
-| `04` | Cybersecurity — security fundamentals, Wireshark, TryHackMe | 🎯 Goal |
-
-## 🧰 Toolbox
-
 <div align="center">
-
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-0d1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7)
-![Wireshark](https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=38BDF8)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
-
-## 📂 What You'll Find Here
-
-- **`network-plus-labs`** — hands-on Network+ labs with topologies and notes
-- **`home-lab`** — my home network lab, documented step by step
-- **`network-scripts`** — small Python/Bash tools for networking tasks
-- **`security-writeups`** — notes from my cybersecurity learning journey
-
-## 🎭 Beyond the Terminal
-
-When I'm not studying packets and protocols, I'm into **anime** and **TV series** — especially stories about strategy, rebellion, and hacking.
-
-- ♟️ **Code Geass** — *"The only ones who should kill are those who are prepared to be killed."*
-- 💻 **Mr. Robot** — *"Hello, friend."*
-- 🎭 **Money Heist** — *"The plan is perfect. Now execute it."*
-
-Strategy from Zero. Curiosity from Elliot. Precision from the Professor. Discipline from the lab.
-
----
-
-<div align="center">
-
-### 🌐 First, understand the network. Then, protect it. 🔐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:1a0533,100:0d1117&height=90&section=footer" width="100%" />
-
+  <img src="assets/lower.svg" width="100%" alt="About me, roadmap, toolbox, repositories, Code Geass, Mr. Robot and Money Heist" />
 </div>
