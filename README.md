@@ -13,5 +13,5 @@
 </div>
 
 <div align="center">
-  <img src="assets/lower.svg?v=3" width="100%" alt="About me, roadmap, toolbox, repositories, Code Geass, Mr. Robot and Money Heist" />
+  <img src="assets/lower.svg?v=4" width="100%" alt="About me, roadmap, toolbox, repositories, Code Geass, Mr. Robot and Money Heist" />
 </div>
