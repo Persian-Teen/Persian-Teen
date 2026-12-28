@@ -89,9 +89,9 @@ text{font-family:"Segoe UI",Arial,Helvetica,sans-serif}
 <text x="38" y="1258" class="body">Anime &amp; series about <tspan class="purple bold">strategy</tspan>, <tspan class="red bold">rebellion</tspan> and <tspan class="green bold">hacking</tspan>:</text>
 <g class="float" style="animation-delay:0.0s"><rect x="38" y="1280" width="296" height="142" rx="16" fill="#11161d" fill-opacity=".9" stroke="#7c3aed" stroke-opacity=".75"/>
 <text x="60" y="1318" class="body">♟️  <tspan class="bold" fill="#f0f6fc">Code Geass</tspan></text>
-<text x="60" y="1350" class="small">"The only ones who should</text>
-<text x="60" y="1374" class="small">kill are those who are</text>
-<text x="60" y="1398" class="small">prepared to be killed."</text>
+<text x="60" y="1350" class="small">"Only those prepared</text>
+<text x="60" y="1374" class="small">to be killed should kill."</text>
+<text x="60" y="1398" class="small"></text>
 </g>
 <g class="float" style="animation-delay:0.7s"><rect x="350" y="1280" width="296" height="142" rx="16" fill="#11161d" fill-opacity=".9" stroke="#22c55e" stroke-opacity=".75"/>
 <text x="372" y="1318" class="body">💻  <tspan class="bold" fill="#f0f6fc">Mr. Robot</tspan></text>
