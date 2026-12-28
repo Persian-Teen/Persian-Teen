@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="Linux terminal: whoami Persian-Teen, current mission Network+, next mission cybersecurity">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f0d"/>
+      <stop offset="0.55" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#140a24"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset="0.55" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#dc2626"/>
+    </linearGradient>
+    <style>
+      text { font-family: "Fira Code", "JetBrains Mono", Consolas, "Courier New", monospace; font-size: 21px; }
+      .prompt { fill: #4ade80; font-weight: 700; }
+      .path { fill: #38bdf8; font-weight: 700; }
+      .cmd { fill: #22ff88; font-weight: 700; }
+      .out { fill: #e6edf3; }
+      .accent { fill: #c4b5fd; }
+      .warn { fill: #fbbf24; }
+      .quote { fill: #7dd3fc; font-style: italic; }
+      .title { fill: #8b949e; font-size: 16px; }
+      .line { opacity: 0; animation: appear 0.35s ease forwards; }
+      .d1 { animation-delay: 0.2s; } .d2 { animation-delay: 0.7s; }
+      .d3 { animation-delay: 1.3s; } .d4 { animation-delay: 1.8s; }
+      .d5 { animation-delay: 2.4s; } .d6 { animation-delay: 2.9s; }
+      .d7 { animation-delay: 3.5s; } .d8 { animation-delay: 4.0s; }
+      .d9 { animation-delay: 4.6s; }
+      .cursor { fill: #22ff88; animation: blink 1s steps(1) infinite; }
+      @keyframes appear { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="996" height="436" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="2" y="2" width="996" height="46" rx="14" fill="#161b22"/>
+  <rect x="2" y="34" width="996" height="14" fill="#161b22"/>
+  <circle cx="34" cy="25" r="8" fill="#ff5f57"/>
+  <circle cx="62" cy="25" r="8" fill="#febc2e"/>
+  <circle cx="90" cy="25" r="8" fill="#28c840"/>
+  <text class="title" x="500" y="31" text-anchor="middle">persian-teen@github: ~</text>
+
+  <g class="line d1">
+    <text x="34" y="92"><tspan class="prompt">persian-teen@github</tspan><tspan class="out">:</tspan><tspan class="path">~</tspan><tspan class="out">$ </tspan><tspan class="cmd">whoami</tspan></text>
+  </g>
+  <g class="line d2">
+    <text class="accent" x="34" y="124">Persian-Teen</text>
+  </g>
+
+  <g class="line d3">
+    <text x="34" y="176"><tspan class="prompt">persian-teen@github</tspan><tspan class="out">:</tspan><tspan class="path">~</tspan><tspan class="out">$ </tspan><tspan class="cmd">cat current_mission.txt</tspan></text>
+  </g>
+  <g class="line d4">
+    <text class="out" x="34" y="208">Master networking fundamentals and earn <tspan class="warn">CompTIA Network+</tspan></text>
+  </g>
+
+  <g class="line d5">
+    <text x="34" y="260"><tspan class="prompt">persian-teen@github</tspan><tspan class="out">:</tspan><tspan class="path">~</tspan><tspan class="out">$ </tspan><tspan class="cmd">cat next_mission.txt</tspan></text>
+  </g>
+  <g class="line d6">
+    <text class="out" x="34" y="292"><tspan class="accent">Cybersecurity</tspan> — understand systems deeply, then defend them</text>
+  </g>
+
+  <g class="line d7">
+    <text x="34" y="344"><tspan class="prompt">persian-teen@github</tspan><tspan class="out">:</tspan><tspan class="path">~</tspan><tspan class="out">$ </tspan><tspan class="cmd">./philosophy.sh</tspan></text>
+  </g>
+  <g class="line d8">
+    <text class="quote" x="34" y="376">"Strategy first. Knowledge always. Shortcuts never."</text>
+  </g>
+
+  <g class="line d9">
+    <text x="34" y="420"><tspan class="prompt">persian-teen@github</tspan><tspan class="out">:</tspan><tspan class="path">~</tspan><tspan class="out">$ </tspan></text>
+    <rect class="cursor" x="356" y="402" width="12" height="22"/>
+  </g>
+</svg>
